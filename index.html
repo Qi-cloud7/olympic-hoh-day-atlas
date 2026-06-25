@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hoh Rain Forest One-Day Photo Atlas</title>
+    <link rel="stylesheet" href="./styles.css?v=hoh-field-pages-1" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="Page sections">
+        <a href="#route">Drive Map</a>
+        <a href="#fuel">Fuel</a>
+        <a href="#plan">Plan</a>
+        <a href="#stops">Hoh Stops</a>
+        <a href="#photo">Photo Guide</a>
+        <a href="#safety">Safety</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="date-line">One-day Hoh run from Redmond | Leave 6:30 AM | Edmonds-Kingston ferry route</p>
+          <h1>Hoh Rain Forest First</h1>
+          <p>
+            No hotel, no fake easy loop: this is a long one-day rainforest-focused plan that uses
+            the Edmonds-Kingston ferry as the scenic upper-route break, then gives Hoh the main block.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#route">See Route</a>
+            <a class="button" href="#plan">See Timeline</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="./assets/hoh-rainforest-real.jpg" alt="Mossy big leaf maples in Hoh Rain Forest" />
+        </figure>
+      </div>
+    </header>
+
+    <main>
+      <section class="brief band">
+        <article>
+          <strong>Main goal</strong>
+          <p>Spend the most meaningful time in Hoh Rain Forest: Hall of Mosses, Spruce Nature Trail, and a calm Hoh River Trail turnaround.</p>
+        </article>
+        <article>
+          <strong>Hard truth</strong>
+          <p>This is still a huge day, but the ferry makes the upper route more humane: sea views, camera break, restroom/snack reset, then push to Hoh.</p>
+        </article>
+        <article>
+          <strong>Stop rule</strong>
+          <p>The ferry is the photo stop. Add Lake Crescent only if ferry timing and traffic are unusually kind. Rialto is not part of this plan.</p>
+        </article>
+      </section>
+
+      <section id="route" class="section">
+        <div class="section-heading">
+          <span>Drive map</span>
+          <h2>Choose the route by how much Hoh time you want</h2>
+          <p>Google Maps screenshots are saved locally for planning shape. Check live routing, road status, park alerts, and fatigue before committing.</p>
+        </div>
+        <div class="toolbar" role="group" aria-label="Route selector">
+          <button class="map-filter active" type="button" data-route="primary">Ferry + Hoh</button>
+          <button class="map-filter" type="button" data-route="tiny">Tiny Lake stop</button>
+          <button class="map-filter" type="button" data-route="direct">No-ferry fallback</button>
+          <button class="map-filter" type="button" data-route="backup">Quinault backup</button>
+        </div>
+        <div class="map-layout">
+          <div id="mapPanel" class="map-panel" aria-live="polite"></div>
+          <aside id="routeNotes" class="route-notes" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <section id="fuel" class="section band">
+        <div class="section-heading">
+          <span>Fuel plan</span>
+          <h2>Do not test a 400-mile tank on this route</h2>
+          <p>
+            The ferry route plus Hoh spur can exceed your safe fuel margin once waits, detours,
+            idling, and return-route decisions are included. Start full, top up on the peninsula,
+            and fill again before leaving the west side if the gauge is below half.
+          </p>
+        </div>
+        <div id="fuelGrid" class="fuel-grid"></div>
+      </section>
+
+      <section id="plan" class="section band">
+        <div class="section-heading">
+          <span>Timeline</span>
+          <h2>Leave at 6:30, protect the rainforest block</h2>
+        </div>
+        <div class="timeline">
+          <article><time>6:30</time><div><h3>Leave Redmond</h3><p>Full tank, breakfast packed, coffee ready, offline maps saved. Aim for Edmonds early enough to absorb ferry wait.</p></div></article>
+          <article><time>7:15</time><div><h3>Edmonds ferry line</h3><p>Check WSDOT before committing. If the wait is ugly, use the no-ferry fallback. If it is sane, this is your sea-view photo break.</p></div></article>
+          <article><time>8:00</time><div><h3>Edmonds -> Kingston ferry</h3><p>Use the ferry for water, gulls, ferry wake, silhouettes, phone video, restroom, and a mental reset before the long peninsula drive.</p></div></article>
+          <article><time>8:45</time><div><h3>Fuel check after Kingston</h3><p>If you did not start truly full, top up around Kingston/Poulsbo. Otherwise plan the main refill around Sequim or Port Angeles.</p></div></article>
+          <article><time>10:15</time><div><h3>Lake Crescent decision</h3><p>Only take a 10-minute pullout if timing is ahead of plan. Otherwise keep Hoh protected.</p></div></article>
+          <article><time>10:30</time><div><h3>Main refill before the remote stretch</h3><p>Top up around Sequim or Port Angeles before Lake Crescent. This is the cleanest way to make Hoh + return comfortable.</p></div></article>
+          <article><time>11:45</time><div><h3>Arrive Hoh area target</h3><p>Real arrival may be later with ferry/traffic. Park once, commit to slow shooting, and avoid moving the car unnecessarily.</p></div></article>
+          <article><time>11:30</time><div><h3>Hall of Mosses</h3><p>Start with the iconic loop while energy is high. Work compositions slowly instead of treating it as a checklist.</p></div></article>
+          <article><time>13:00</time><div><h3>Lunch + Spruce Nature Trail</h3><p>Eat at the car or picnic area, then use Spruce for river/forest variety and fewer repeated frames.</p></div></article>
+          <article><time>14:30</time><div><h3>Hoh River Trail turnaround</h3><p>Walk 30-60 minutes out only if energy and time are good. Turn around before the day becomes unsafe.</p></div></article>
+          <article><time>16:00</time><div><h3>Leave Hoh</h3><p>This is the safety anchor. Starting home later makes the final drive much less fun. Return route can be ferry or south drive based on live waits.</p></div></article>
+          <article><time>16:45</time><div><h3>Forks fuel decision</h3><p>If you are below half tank, fill in Forks before committing to the return. Do not assume the next convenient station will appear when you want it.</p></div></article>
+          <article><time>21:00+</time><div><h3>Likely Redmond return</h3><p>Could be later with ferry waits, traffic, dinner stops, or fatigue breaks.</p></div></article>
+        </div>
+      </section>
+
+      <section id="stops" class="section">
+        <div class="section-heading">
+          <span>Hoh field notes</span>
+          <h2>Spend time inside the forest, not around it</h2>
+        </div>
+        <div id="stopGrid" class="stop-grid"></div>
+      </section>
+
+      <section id="photo" class="section band">
+        <div class="section-heading">
+          <span>Photographer guide</span>
+          <h2>Rainforest images reward patience</h2>
+        </div>
+        <div class="photo-grid">
+          <article>
+            <h3>Lens strategy</h3>
+            <p>Use 24-70mm for layered trunks and moss corridors, 70-200mm for compression, and a macro/close-focus option for ferns, bark, drops, and nurse-log details.</p>
+          </article>
+          <article>
+            <h3>Light strategy</h3>
+            <p>Overcast is good. Harsh sun makes contrast messy, so search for shaded moss, river edges, backlit leaves, and clean dark backgrounds.</p>
+          </article>
+          <article>
+            <h3>Video prompts</h3>
+            <p>Slow push through moss corridor, vertical pan up a maple trunk, 10-second river audio, handheld reveal from fern foreground to canopy.</p>
+          </article>
+          <article>
+            <h3>What to skip</h3>
+            <p>Skip Rialto, Ruby, or deep side quests on this day. You wanted rainforest; let the day be about rainforest.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="safety" class="section">
+        <div class="section-heading">
+          <span>Safety and logistics</span>
+          <h2>The drive is the risk</h2>
+        </div>
+        <div class="brief">
+          <article><strong>Roads</strong><p>Check NPS current road conditions for Upper Hoh Road before leaving. If Upper Hoh is closed or delayed, use Quinault backup.</p></article>
+          <article><strong>Ferry waits</strong><p>Check WSDOT before leaving and again near Edmonds. If the ferry line is bad, use the no-ferry fallback rather than burning Hoh time.</p></article>
+          <article><strong>Fuel margin</strong><p>With a 400-mile full-tank estimate, top up before Lake Crescent and again in Forks if below half. Remote peninsula driving deserves boring fuel decisions.</p></article>
+          <article><strong>Park pass</strong><p>Olympic private vehicle pass is cashless, $30, and valid seven days. Bring card/mobile payment plus offline maps.</p></article>
+        </div>
+      </section>
+
+      <section id="sources" class="section sources band">
+        <div class="section-heading">
+          <span>Sources</span>
+          <h2>Check these before starting the car</h2>
+        </div>
+        <div class="source-list">
+          <a href="https://www.nps.gov/olym/planyourvisit/current-road-conditions.htm" target="_blank" rel="noreferrer">NPS Olympic road conditions</a>
+          <a href="https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm" target="_blank" rel="noreferrer">NPS Hoh Rain Forest</a>
+          <a href="https://www.nps.gov/olym/planyourvisit/fees.htm" target="_blank" rel="noreferrer">NPS Olympic fees</a>
+          <a href="https://wsdot.com/ferries/schedule/scheduledetailbyroute.aspx?route=ed-king" target="_blank" rel="noreferrer">WSDOT Edmonds-Kingston schedule</a>
+          <a href="https://wsdot.com/ferries/vesselwatch/" target="_blank" rel="noreferrer">WSDOT vessel watch</a>
+          <a href="https://forecast.weather.gov/MapClick.php?lat=47.86&lon=-123.93" target="_blank" rel="noreferrer">Weather near Hoh</a>
+          <a href="https://www.google.com/maps/dir/Redmond,+WA/Hoh+Rain+Forest+Visitor+Center/Redmond,+WA" target="_blank" rel="noreferrer">Live Google route</a>
+          <a href="https://www.google.com/maps/search/gas+stations+near+Sequim+WA" target="_blank" rel="noreferrer">Gas near Sequim</a>
+          <a href="https://www.google.com/maps/search/gas+stations+near+Forks+WA" target="_blank" rel="noreferrer">Gas near Forks</a>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js?v=hoh-field-pages-1"></script>
+  </body>
+</html>
